@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=200&section=header&text=Mustika%20Dwi%20Kharisma&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=AI%20Specialist%20%7C%20Finance%20%26%20Operations&descAlignY=60&descSize=18" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=200&section=header&text=Mustika%20Dwi%20Kharisma&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=AI%20Specialist%20%7C%20Finance%20%E2%80%A2%20Operations&descAlignY=60&descSize=18" width="100%"/>
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&multiline=false&width=600&lines=AI+Specialist+%F0%9F%A4%96+%7C+Builder+by+Night;ERP+Systems+%7C+AI-Assisted+Development;Finance+%26+Ops+meets+AI+%E2%9C%A8;Building+tools+no+one+else+builds)](https://git.io/typing-svg)
 
@@ -70,12 +70,12 @@ class MustikaDwiKharisma:
 
 <div align="center">
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=mustikadwi6905-tech&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true&bg_color=0D1117&title_color=A78BFA&icon_color=A78BFA&text_color=CDD9E5"/>
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mustikadwi6905-tech&layout=compact&langs_count=8&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=A78BFA&text_color=CDD9E5"/>
+<img height="180em" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=mustikadwi6905-tech&theme=tokyonight"/>
+<img height="180em" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=mustikadwi6905-tech&theme=tokyonight"/>
 
 <br/>
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=mustikadwi6905-tech&theme=tokyonight&hide_border=true&background=0D1117&ring=A78BFA&fire=A78BFA&currStreakLabel=A78BFA" alt="GitHub Streak"/>
+<img src="https://streak-stats.demolab.com/?user=mustikadwi6905-tech&theme=tokyonight&hide_border=true&background=0D1117&ring=A78BFA&fire=A78BFA&currStreakLabel=A78BFA" alt="GitHub Streak"/>
 
 </div>
 
@@ -99,7 +99,7 @@ class MustikaDwiKharisma:
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=mustikadwi6905-tech&theme=tokyo-night&bg_color=0D1117&color=A78BFA&line=7C3AED&point=A78BFA&area=true&hide_border=true" width="100%"/>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=mustikadwi6905-tech&theme=tokyonight" width="100%"/>
 
 </div>
 
